@@ -30,10 +30,41 @@ auto subtract(auto a , auto b){ // also work as template
 }
 
 int main() {
-                cout << subtract(5,4) << endl ;
-                cout << subtract(2.2,1.1) << endl ;
-              compare(4,5) ;
+              //  cout << subtract(5,4) << endl ;
+             //   cout << subtract(2.2,1.1) << endl ;
+           //   compare(4,5) ;
              // compare('a' ,'a') ;
             //   compare(3.3,4.3) ;
+
+            cout << subtract<float>(3.4,4.5) ;
     return 0;
 }
+// #include <iostream>
+// using namespace std;
+
+// //Template Function
+// template < typename T>
+// void PrintFun(T a)
+// {
+//    cout << "simple template" << endl ;
+//    cout<<a << endl ;
+// }
+// //Specialized Template Function
+// template <>
+// void PrintFun<double>(double a)
+// {
+//  cout << "Specialized template" << endl ;
+// cout<<scientific<<a << endl; 
+// }
+// // simple function
+// void PrintFun(double a){
+// cout << "Function call " << endl;
+// cout << a << endl ;
+// }
+// int main()
+// {
+//  PrintFun(3.2); //output: 3.200000e+000
+//  //PrintFun<int>(3.4) ;
+//  return 0 ;
+// }
+
